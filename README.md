@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Sheema Syed ✨</h1>
+<h1 align="center">Hi there, I'm Sheema Sayyd ✨</h1>
 
 <div align="center">
   
@@ -15,7 +15,7 @@
 
 
 ```yaml
-Name: Sheema Syed
+Name: Sheema Sayyd
 Role: Full Stack Developer & AI Enthusiast
 Email: shma.syd975@gmail.com
 Current Focus: AI/ML, Web Development, Creative Design
